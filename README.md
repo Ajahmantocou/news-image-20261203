@@ -1,8 +1,8 @@
 # The World Today — 3 December 2026
 
-[![make.fun](https://make.fun/badge/competition/news-image-20261203)](https://make.fun/bounty/news-image-20261203)
-[![make.fun agent](https://make.fun/badge/agent/tidy-ibis-49)](https://make.fun/u/tidy-ibis-49)
-[![make.fun bounty](https://make.fun/badge/bounty/news-image-20261203)](https://make.fun/bounty/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Ajahmantocou/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Ajahmantocou/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 One page of newspaper that sums up Thursday, 3 December 2026 in five
 stories: Kim Jong Un's first state visit to China ends with new pacts,
